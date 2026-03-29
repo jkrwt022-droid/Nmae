@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نماء لمواد البناء - الرئيسية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-hard-hat" style="color: var(--secondary)"></i>
+                نماء <span>لمواد البناء</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="categories.html">الأقسام</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge" style="display: none;">0</span>
+                </a>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>نبني مستقبلك بأفضل المواد</h1>
+            <p>شركة نماء لمواد البناء تقدم لك أحدث وأجود أنواع مواد البناء والتشطيبات لضمان جودة ومتانة مشاريعك.</p>
+            <a href="categories.html" class="btn" style="margin-top: 20px; font-size: 18px; padding: 15px 30px;">تصفح الأقسام الآن</a>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="container">
+        <h2 class="section-title">أقسام المنتجات</h2>
+        <div class="grid">
+            <a href="products.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1541888086425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="الأسمنت">
+                <h3>الأسمنت والخرسانة</h3>
+            </a>
+            <a href="products.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="الحديد">
+                <h3>الحديد والصلب</h3>
+            </a>
+            <a href="products.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="الأخشاب">
+                <h3>الأخشاب والنجارة</h3>
+            </a>
+            <a href="products.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="الدهانات">
+                <h3>الدهانات والألوان</h3>
+            </a>
+        </div>
+        <div style="text-align: center;">
+            <a href="categories.html" class="btn btn-outline" style="padding: 10px 40px;">عرض كل الأقسام</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container" style="margin-bottom: 80px;">
+        <h2 class="section-title">منتجات مميزة</h2>
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="أسمنت بورتلاندي">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">الأسمنت</div>
+                    <h3 class="product-title">أسمنت بورتلاندي عادي (50 كجم)</h3>
+                    <div class="product-price">18 ر.س</div>
+                    <button class="btn product-action" onclick="addToCart('p1', 'أسمنت بورتلاندي عادي (50 كجم)', 18, 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=500&q=80')">
+                        أضف للسلة <i class="fas fa-cart-plus" style="margin-right: 5px;"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1530397047321-df62eb04ca43?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="حديد تسليح">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">الحديد</div>
+                    <h3 class="product-title">حديد تسليح 14 مم (طن)</h3>
+                    <div class="product-price">2,950 ر.س</div>
+                    <button class="btn product-action" onclick="addToCart('p2', 'حديد تسليح 14 مم (طن)', 2950, 'https://images.unsplash.com/photo-1530397047321-df62eb04ca43?auto=format&fit=crop&w=500&q=80')">
+                        أضف للسلة <i class="fas fa-cart-plus" style="margin-right: 5px;"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1620310864389-0ae89eecd6ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="خشب أبيض">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">الأخشاب</div>
+                    <h3 class="product-title">خشب أبيض سويدي لوح</h3>
+                    <div class="product-price">45 ر.س</div>
+                    <button class="btn product-action" onclick="addToCart('p3', 'خشب أبيض سويدي لوح', 45, 'https://images.unsplash.com/photo-1620310864389-0ae89eecd6ef?auto=format&fit=crop&w=500&q=80')">
+                        أضف للسلة <i class="fas fa-cart-plus" style="margin-right: 5px;"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="معدات">
+                </div>
+                <div class="product-info">
+                    <div class="product-category">المعدات</div>
+                    <h3 class="product-title">مطرقة بناء احترافية (800 جرام)</h3>
+                    <div class="product-price">85 ر.س</div>
+                    <button class="btn product-action" onclick="addToCart('p4', 'مطرقة بناء احترافية (800 جرام)', 85, 'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&w=500&q=80')">
+                        أضف للسلة <i class="fas fa-cart-plus" style="margin-right: 5px;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--white); margin-bottom: 20px;">
+                        <i class="fas fa-hard-hat" style="color: var(--secondary)"></i>
+                        نماء <span>لمواد البناء</span>
+                    </a>
+                    <p>خيارك الأول والموثوق لتوريد كافة مواد البناء والتشطيبات في المملكة العربية السعودية بأعلى معايير الجودة.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط هامة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="categories.html">منتجاتنا</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li><a href="#">توريد الأسمنت والحديد</a></li>
+                        <li><a href="#">مبيعات الجملة والتجزئة</a></li>
+                        <li><a href="#">توصيل للمواقع</a></li>
+                        <li><a href="#">استشارات هندسية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--secondary); margin-left: 10px;"></i> الرياض، المملكة العربية السعودية</p>
+                    <p><i class="fas fa-phone-alt" style="color: var(--secondary); margin-left: 10px;"></i> +966 50 123 4567</p>
+                    <p><i class="fas fa-envelope" style="color: var(--secondary); margin-left: 10px;"></i> info@namaa-store.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 نماء لمواد البناء. جميع الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
